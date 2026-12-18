@@ -1,0 +1,2 @@
+﻿cd C:\Users\hp\AI-Terminal-Bridge\step1
+Select-String -Path .\last_reply.txt -Pattern '

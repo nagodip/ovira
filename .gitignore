@@ -1,0 +1,17 @@
+
+# Generated and private files
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.bak
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+ext-key.xml
+audit.jsonl
+backup/
+build_tmp/

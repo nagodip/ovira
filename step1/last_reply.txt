@@ -1,0 +1,31 @@
+﻿Ye rahi chhoti script, jo sirf hi print karti hai:
+Confirming the test message reached this chat
+
+Confirming the test message reached this chat
+
+Ye rahi chhoti script, jo sirf hi print karti hai:
+
+
+powershell
+
+```powershell
+# BRIDGE-TASK: say-hi
+# RISK: low
+# WHY: test ke liye sirf hi print karna
+Write-Output "hi"
+Write-Output "BRIDGE-RESULT: OK"
+```
+
+
+Ye message ask.ps1 ne isi chat mein type kiya lag raha hai, yaani extension isi tab par chal raha hai. Test ke liye ek nayi alag Claude chat tab kholo aur purani tabs band kar do. Is chat ka jawab ab last_reply.txt mein aayega, to wahi fence check chalao:
+
+
+powershell
+
+```
+cd C:\Users\hp\AI-Terminal-Bridge\step1
+Select-String -Path .\last_reply.txt -Pattern '```' | Select-Object LineNumber, Line
+```
+
+
+Do fence lines dikhni chahiye. Output bhejo.

@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "AI Bridge Hands v2",
+  "version": "2.1",
+  "host_permissions": [
+    "http://127.0.0.1:8765/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://claude.ai/*",
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*"
+      ],
+      "js": [
+        "content.js",
+        "reply.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArxv61OdGQIp5HAZA30Q1zis1JcvPXIEsLDkpjNFw0C/dZI49lxkEKgORkipJDAiGwMDYXZ9MyJWyd5ke5UpI63t54dXwGxoX8MCt/URFciwDqX1icg4HhVLGm2WUMxjzg1AXsQbkvVywnsVYmjsrqDPU1PfJr7yzGPH5lWX0m5IORP1gqmD/n86DBSFV/zii5v3EKY/tC3F4ikGhFsdduVGZ5foPeCsZNNkXvgvlP8TlpCMKttx1d2Pzyx0SDhA6n+DctIk9W9UWMwsXxC3JRDtYuV4CtA610Xy0HQgFGEYbYd/e+kofoGDGXKMHDUCy718gpJeXMepNsNwlqmF9BQIDAQAB"
+}
